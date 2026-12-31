@@ -9,8 +9,25 @@
 
 **第一次装，或之前解压后只能玩原版？** 选“新玩家一键安装包”。两个包只要下一个，每个约 20 KB。解压后运行安装助手，它会按需下载并校验文件。
 
+<details>
+<summary><strong>不确定该下哪个包？展开复制给 AI 的安装指令</strong></summary>
+
+将下面整段复制到能访问本机文件的 Codex 等 AI 助手对话框。请勿在命令行执行。
+
+```text
+请帮我在 Windows 上安装或修复 Steam 版《誓死坚守》战役扩展。
+先读 https://github.com/Gywikun/Until-We-Die-Downloads/blob/main/INSTALL.md
+定位游戏目录，等我退出游戏后再操作。缺少加载器用新玩家包，加载器完整用老玩家更新包。已是最新版且运行正常就不用重装。
+只用教程列出的下载来源，核对 SHA-256 后再运行图形助手。保留存档和其他 MOD，遇到冲突或多份游戏先停下确认。不要强退游戏或开新局。
+完成后核对插件、启动脚本和备份，告诉我如何选关。无法操作窗口时告诉我该点哪里，未实测的步骤请明确说明。
+```
+
+[分别查看首次安装、老玩家更新和只读排查指令](INSTALL.md#交给-ai-处理)
+
+</details>
+
 <p align="center">
-  <a href="#实机演示">实机视频</a> · <a href="INSTALL.md">详细安装与排错</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="#玩家反馈">玩家反馈</a>
+  <a href="#实机演示">实机视频</a> · <a href="INSTALL.md">详细安装与排错</a> · <a href="INSTALL.md#交给-ai-处理">复制 AI 指令</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="#玩家反馈">玩家反馈</a>
 </p>
 
 ---

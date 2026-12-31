@@ -2,11 +2,13 @@
 
 [返回下载首页](README.md) · [所有版本](https://github.com/Gywikun/Until-We-Die-Downloads/releases) · [反馈问题与建议](README.md#玩家反馈)
 
-## v1.2.1-E 狂热者公开测试版 · 2026 年 12 月 31 日
+## v1.2.1-E 狂热者正式版 · 2026 年 12 月 31 日
 
-[下载 Windows x64 完整测试包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip) · [测试版发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.1-E)
+[下载 Windows x64 完整 MOD 包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip) · [正式发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.1-E)
 
-本次测试集中在第二关《革命广场》的狂热者动作。攻击间隔、伤害和存档格式不变。v1.2.1 仍为最新正式版。
+本次更新集中在第二关《革命广场》的狂热者动作。攻击间隔、伤害和存档格式不变。
+
+**已安装 v1.2.1-E 的玩家无需重新下载。** 本次沿用原 E 版安装包，包内说明仍写着“公开测试版”。
 
 | 问题 | E 版调整 |
 | --- | --- |
@@ -19,9 +21,7 @@
 
 ---
 
-## v1.2.1 正式版 · 2026 年 12 月 30 日
-
-[下载 Windows x64 玩家安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1/Winter-Crossing-v1.2.1-win-x64-263139A2.zip) · [正式发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.1)
+## v1.2.1 历史更新 · 2026 年 12 月 30 日
 
 ### 第二关《革命广场》
 

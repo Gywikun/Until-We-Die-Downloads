@@ -23,20 +23,40 @@
 
 E 版运行正常就无需重装。想换用带中文报错提示的启动脚本，可用更新包。
 
-<details>
-<summary><strong>想让 AI 帮忙安装？展开复制指令</strong></summary>
+**[AI 指令](INSTALL.md#交给-ai-处理)**　[新装](INSTALL.md#首次安装) · [更新](INSTALL.md#老玩家更新) · [只读排查](INSTALL.md#安装后打不开或只能玩原版)
 
-将下面整段复制到能访问本机文件的 Codex 等 AI 助手对话框。请勿在命令行执行。
+<details>
+<summary>复制通用安装与修复指令</summary>
+
+将下面整段复制到能访问本机文件的 Codex 等 AI 助手对话框。请勿在命令行执行。需要时可附上[安装教程](https://github.com/Gywikun/Until-We-Die-Downloads/blob/main/INSTALL.md)链接。
 
 ```text
-请帮我在 Windows 上安装或修复 Steam 版《誓死坚守》战役扩展。
-先读 https://github.com/Gywikun/Until-We-Die-Downloads/blob/main/INSTALL.md
-定位游戏目录，等我退出游戏后再操作。缺少加载器用新玩家包，加载器完整用老玩家更新包。已是最新版且运行正常就不用重装。
-只用教程列出的下载来源，核对 SHA-256 后再运行图形助手。保留存档和其他 MOD，遇到冲突或多份游戏先停下确认。不要强退游戏或开新局。
-完成后核对插件、启动脚本和备份，告诉我如何选关。无法操作窗口时告诉我该点哪里，未实测的步骤请明确说明。
-```
+请安装或修复 Steam 版
+《誓死坚守》战役扩展。
+请先读 GitHub 教程。
+仓库所有者 Gywikun
+仓库名
+Until-We-Die-Downloads
+main 分支 INSTALL.md
 
-[分别查看首次安装、老玩家更新和只读排查指令](INSTALL.md#交给-ai-处理)
+用 Steam 定位游戏目录，
+等我退出后再操作。
+多份游戏或冲突先问我。
+缺加载器用新装包，
+加载器完整用更新包。
+已是最新版且运行正常
+就不用重装。
+
+只用教程内的下载来源，
+核对 SHA-256 后
+再运行安装助手。
+保留存档和其他 MOD。
+不要强退游戏或开新局。
+核对插件、脚本和备份，
+告诉我如何选关。
+不能操作时请指导点击，
+未实测的步骤请说明。
+```
 
 </details>
 
@@ -49,30 +69,15 @@ E 版运行正常就无需重装。想换用带中文报错提示的启动脚本
 3. **安装**　选中 `Until We Die.exe` 所在的文件夹。新装点 **开始安装**，更新点 **备份并更新**。
 4. **启动**　双击 **`三关选关.bat`**。安装成功后可在游戏目录找到它。首次启动需要一些时间。
 
-<details>
-<summary><strong>找不到游戏目录？</strong></summary>
+**找不到目录？** 在 Steam 库右键《誓死坚守》，选 **管理 → 浏览本地文件**。把地址栏路径粘贴到助手里，无需手动复制文件。
 
-在 Steam 库右键《誓死坚守》，选择 **管理 → 浏览本地文件**。确认能直接看到 `Until We Die.exe` 后，将地址栏路径粘贴到助手里。无需手动复制文件到游戏目录。
+**备份与冲突**　新装会按需补齐加载器，更新会保留已有加载器。两种助手都会先备份将替换的文件和 `BepInEx\saves` 里的存档。遇到冲突请按提示处理，先不要删除原文件。
 
-</details>
+**[安装与排错](INSTALL.md)** · [下载失败](INSTALL.md#下载失败怎么办) · [报错](INSTALL.md#常见中文提示) · [存档](INSTALL.md#备份与恢复)
 
-<details>
-<summary><strong>助手会改动哪些文件？</strong></summary>
+[手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip)（自备加载器） · [源码](installer/)
 
-新装助手会按需补齐加载器和首次启动依赖，更新助手会保留现有加载器。两种助手在写入前都会备份将替换的文件和已有的 `BepInEx\saves` 存档。如遇冲突，请按中文提示操作，先不要删除原文件。[查看备份位置与恢复方法](INSTALL.md#备份与恢复)
-
-</details>
-
-<details>
-<summary><strong>手动安装包与源码</strong></summary>
-
-手动安装需自备加载器。[下载 E 版手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip) · [查看安装助手源码](installer/)
-
-GitHub 自动生成的 `Source code` 和 `Code → Download ZIP` 均不适用于安装。第三方修改版游戏的安全性和兼容性未经验证。
-
-</details>
-
-[教程](INSTALL.md) · [下载失败](INSTALL.md#下载失败怎么办) · [报错](INSTALL.md#常见中文提示) · [恢复存档](INSTALL.md#备份与恢复)
+<sub>GitHub 的 Source code 和 Code → Download ZIP 不能用于安装。第三方修改版游戏的安全性和兼容性未经验证。</sub>
 
 ### 选择关卡
 

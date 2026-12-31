@@ -1,30 +1,50 @@
-# 《誓死坚守》战役扩展
+<h1 align="center">誓死坚守 · 战役扩展</h1>
 
-**革命广场 · 万足渡河**　｜　Windows x64　｜　非官方 MOD
+<p align="center"><strong>革命广场　·　万足渡河</strong>　｜　非官方 MOD</p>
 
-[**下载 v1.2.1-E 狂热者正式版 · Windows x64 · 18.8 MB**](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip)
+<p align="center">
+  <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip"><strong>⬇ 下载 v1.2.1-E 狂热者正式版</strong></a><br>
+  <sub>Windows x64　·　18.8 MB　·　需自备游戏本体</sub>
+</p>
 
-[完整更新记录](CHANGELOG.md)　·　[安装与升级](#安装与升级)　·　[反馈问题与建议](#玩家反馈)
+<p align="center">
+  <a href="#实机演示">实机视频</a> · <a href="#安装与升级">安装指南</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="#玩家反馈">玩家反馈</a>
+</p>
 
-**已安装 v1.2.1-E 的玩家无需重新下载。** 本次沿用原 E 版安装包，包内说明仍写着“公开测试版”。
+---
 
-这是完整 MOD 包，不含游戏本体。已安装游戏和 BepInEx 6 IL2CPP x64 的玩家只需下载上方一个包。升级前请备份旧插件和存档。
+<img align="right" width="36%" src="https://github.com/user-attachments/assets/290d348f-2b54-4ce7-9952-85a4c4aff249" alt="狂热者来袭，革命广场第十夜，四名狂热者举斧冲向西墙">
 
-> ⚠️ **游戏本体 · 第三方破解版风险提示**
->
-> [byrutgame.org 的《誓死坚守》页面（俄文）](https://byrutgame.org/17594-until-we-die.html) 将 2021.07.01 版标为内置破解补丁的版本。该站文件的安全性及其与本 MOD 的兼容性均未经核验，建议通过官方渠道获取游戏。
+### 狂热者来袭
 
-## v1.2.1-E 更新了什么
+四名狂热者，几斧破墙？
 
-这次主要调整了第二关《革命广场》里狂热者的动作。
+- **挥斧**　握斧更稳，掉帧时动作不再倒退。
+- **眩晕**　进场被击晕时不再突然横移。
+- **破墙**　四人收斧、回握的节奏各有不同。
 
-- **挥斧**　修复帧率波动时同一次挥斧短暂倒退的问题。第一斧落下前，双手沿斧柄移动得更平顺。
-- **眩晕**　狂热者在靠近工事时被击晕，画面中的角色不再突然横移。
-- **破墙**　四名狂热者一起破墙后，各自收斧和回握的节奏有了区别。
+攻击间隔、伤害和存档格式不变。  
+已安装 E 版的玩家无需重复下载。
 
-攻击间隔、伤害和存档格式不变。多人贴墙前仍可能短暂重叠，严重掉帧时可能跳过部分动作。
+<br clear="both">
 
-## 本版还包含的战役改进
+## 实机演示
+
+**革命广场 · 第十夜**　｜　6.9 秒
+
+https://github.com/user-attachments/assets/ca8d1f89-a01d-45ca-b42a-e19cddf72510
+
+<sub>耐久条按实录显示，脚步和劈砍声为后期拟音。</sub>
+
+### 从举斧到倒地
+
+![狂热者握斧、举斧、下劈和倒地的八个动作姿势](https://github.com/user-attachments/assets/502f02d2-7d20-4062-b09f-c8a15a82c55d)
+
+多人贴墙前仍可能短暂重叠，严重掉帧时可能跳过部分动作。
+
+<details>
+<summary><strong>查看两关的其他改进</strong>　攻城、救援与水路</summary>
+
 
 | 关卡 | 玩家能看到的变化 |
 | --- | --- |
@@ -35,9 +55,39 @@
 
 [查看各项修复细节](CHANGELOG.md)
 
-## 安装要求与启动方式
+</details>
 
-需要自备《誓死坚守》（Until We Die）Windows x64 原版游戏和 BepInEx 6 IL2CPP x64。第二关、第三关和母皇演练的进度分别保存。
+## 安装与升级
+
+首次安装需要《誓死坚守》（Until We Die）Windows x64 原版游戏和 BepInEx 6 IL2CPP x64。
+
+> ⚠️ **游戏本体 · 第三方破解版风险提示**
+>
+> [byrutgame.org 的《誓死坚守》页面（俄文）](https://byrutgame.org/17594-until-we-die.html) 将 2021.07.01 版标为内置破解补丁的版本。该站文件的安全性及其与本 MOD 的兼容性均未经核验，建议通过官方渠道获取游戏。
+
+1. 首次安装 BepInEx 后，运行一次游戏完成初始化，然后退出。
+2. 如已装过旧版，将旧插件、启动脚本和整个 `BepInEx/saves` 目录备份到游戏目录外。请保留原存档，插件目录及其子目录中只留一份 `UntilWeDie.StoryExpansion.dll`。
+3. 下载页面顶部的完整 MOD 包，保留文件夹结构，完整解压到 `Until We Die.exe` 所在目录。
+4. 双击 `三关选关.bat` 或所需关卡的启动文件。更多操作见包内的 `安装与游玩说明.txt`。
+
+请下载文件名含 `win-x64` 的 ZIP。GitHub 自动生成的 `Source code` 压缩包只含下载站文档，不能用于安装。
+
+<details>
+<summary><strong>核对安装包和插件版本</strong>　SHA-256</summary>
+
+正式版沿用原 E 版安装包，包内说明仍写着“公开测试版”。插件管理器显示 `1.2.1`。请核对插件文件 `UntilWeDie.StoryExpansion.dll` 的 SHA-256，E 版以 `087793C6` 开头。
+
+`Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip` 的 SHA-256
+
+```text
+D391279045C9D2818530CB6FD47B2B57E676264E9462C5D8E4BE2ECD6E924317
+```
+
+</details>
+
+### 选择关卡
+
+第二关、第三关和母皇演练的进度分别保存。
 
 | 启动文件 | 进入内容 |
 | --- | --- |
@@ -45,25 +95,6 @@
 | `第二关·革命广场.bat` | 守住十一夜，修桥并护送平民撤离 |
 | `第三关·万足渡河.bat` | 守住九夜，调度水路，迎战驮城母皇 |
 | `驮城母皇·决战演练.bat` | 直接练习决战，进度独立保存 |
-
-## 安装与升级
-
-1. 首次安装 BepInEx 后，运行一次游戏完成初始化，然后退出。
-2. 如已装过旧版，将旧插件、启动脚本和整个 `BepInEx/saves` 目录备份到游戏目录外。请保留原存档，插件目录及其子目录中只留一份 `UntilWeDie.StoryExpansion.dll`。
-3. 下载上方玩家安装包，保留文件夹结构，完整解压到 `Until We Die.exe` 所在目录。
-4. 双击 `三关选关.bat` 或所需关卡的启动文件。更多操作见包内的 `安装与游玩说明.txt`。
-
-请下载文件名含 `win-x64` 的 ZIP。GitHub 自动生成的 `Source code` 压缩包只含下载站文档，不能用于安装。
-
-## 安装包校验
-
-插件管理器显示 `1.2.1`。请核对插件文件 `UntilWeDie.StoryExpansion.dll` 的 SHA-256，E 版以 `087793C6` 开头。
-
-`Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip` 的 SHA-256
-
-```text
-D391279045C9D2818530CB6FD47B2B57E676264E9462C5D8E4BE2ECD6E924317
-```
 
 ## 玩家反馈
 

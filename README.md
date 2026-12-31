@@ -6,7 +6,9 @@
 
 **[下载 v1.2.1 正式版 · Windows x64 · 18.8 MB](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1/Winter-Crossing-v1.2.1-win-x64-263139A2.zip)**　·　[完整更新记录](CHANGELOG.md)　·　[所有版本](https://github.com/Gywikun/Until-We-Die-Downloads/releases)　·　[反馈问题与建议](#玩家反馈)
 
-> **公开测试版**　目前没有公开测试包。狂热者 1.2.1-E 仍在内部测试，相关修复未包含在上方的正式包中。后续测试包会在 [Releases](https://github.com/Gywikun/Until-We-Die-Downloads/releases) 中标为 **Pre-release**。
+**[下载 v1.2.1-E 狂热者公开测试版 · Windows x64 · 18.8 MB](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip)**　·　[测试版发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.1-E)
+
+E 版是完整安装包，可直接安装。想体验狂热者动作调整的玩家可选 E 版，其他玩家可继续使用上方的 v1.2.1 正式版。两版只装一个，切换前请先备份插件和存档。
 
 ## v1.2.1 修复和更新了什么
 
@@ -19,7 +21,7 @@
 
 本次保留原有难度、波次、伤害、经济参数和存档格式。[查看各项修复细节](CHANGELOG.md)
 
-### 开发预览 · 狂热者 1.2.1-E（未公开）
+## v1.2.1-E 公开测试版改了什么
 
 修复帧率波动时挥斧动作短暂倒退、进场眩晕时画面突然跳位的问题。双手沿斧柄移动得更平顺，四名狂热者破墙后的收斧节奏也有了区别。贴墙前仍可能短暂重叠，严重掉帧时仍可能跳过部分动作。
 
@@ -45,10 +47,18 @@
 
 ## 安装包校验
 
+插件管理器中两版都显示 `1.2.1`。E 版插件的 SHA-256 以 `087793C6` 开头，正式版以 `263139A2` 开头。
+
 `Winter-Crossing-v1.2.1-win-x64-263139A2.zip` 的 SHA-256
 
 ```text
 4FDD0FDFBFA6B2A8A522EEFDB9D797317B861723DF1BC8C1AD6EBD66AC02EC5F
+```
+
+`Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip` 的 SHA-256
+
+```text
+D391279045C9D2818530CB6FD47B2B57E676264E9462C5D8E4BE2ECD6E924317
 ```
 
 ## 玩家反馈

@@ -1,39 +1,37 @@
-<h1 align="center">誓死坚守 <sub>· 战役扩展</sub></h1>
+<div align="center">
+  <h1>誓死坚守 · 战役扩展</h1>
+  <p><strong>革命广场 · 万足渡河</strong></p>
+  <p><sub>非官方 MOD · v1.2.1-E 狂热者正式版 · Windows x64 · Steam</sub></p>
+  <p>
+    <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip"><strong>新玩家安装包</strong></a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip"><strong>老玩家更新包</strong></a> · <a href="https://gywikun.github.io/Until-We-Die-Downloads/"><strong>网页下载站 ↗</strong></a>
+  </p>
+  <p>
+    <sub><a href="#安装与升级">步骤</a> · <a href="#选择关卡">选关</a> · <a href="#实机演示">视频</a> · <a href="INSTALL.md">教程</a> · <a href="CHANGELOG.md">更新</a> · <a href="#玩家反馈">反馈</a></sub>
+  </p>
+</div>
 
-<p align="center">
-  <strong>革命广场　·　万足渡河</strong><br>
-  <sub>非官方 MOD　·　v1.2.1-E 狂热者正式版</sub>
-</p>
-
-<p align="center">
-  <a href="#安装与升级">下载</a> · <a href="#选择关卡">选关</a> · <a href="#实机演示">视频</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="#玩家反馈">反馈</a>
-</p>
+---
 
 ## 安装与升级
 
 **只需下载一个包**（约 20 KB）。需自备 Steam 正版游戏和 Windows x64 系统。
 
-<p align="center">
-  <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip"><img src="assets/install.svg" width="376" alt="下载新玩家一键安装包，首次安装或只能玩原版时选这个"></a>
-  <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip"><img src="assets/update.svg" width="376" alt="下载老玩家更新包，旧版能运行或已装好加载器时选这个"></a>
-</p>
+- **[新玩家一键安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip)**　首次安装、缺少加载器，或只有 `BepInEx` 文件夹。
+- **[老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip)**　旧版 MOD 能运行，或已装好 BepInEx 6 IL2CPP x64。
 
-- **[新装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip)**　首次安装、缺少加载器，或只有 `BepInEx` 文件夹。
-- **[更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip)**　旧版 MOD 能运行，或已装好 BepInEx 6 IL2CPP x64。
-
-E 版运行正常就无需重装。想换用带中文报错提示的启动脚本，可用更新包。
+E 版运行正常就无需重装；想换用带中文报错提示的启动脚本，可用更新包。
 
 <!-- 后续调整首页排版时，请保留此俄文链接和风险提示，始终直接显示。 -->
 
-> ⚠️ **第三方破解版风险提示**<br>
-> [byrutgame.org · 俄文页面](https://byrutgame.org/17594-until-we-die.html)
+> [!WARNING]
+> **第三方破解版风险提示** · [byrutgame.org · 俄文页面](https://byrutgame.org/17594-until-we-die.html)
 >
 > 该站曾标注《誓死坚守》2021.07.01 版内置破解补丁。该站文件的安全性及其与本 MOD 的兼容性均未经核验，建议通过官方渠道获取游戏。
 
 **[AI 指令](INSTALL.md#交给-ai-处理)**　[新装](INSTALL.md#首次安装) · [更新](INSTALL.md#老玩家更新) · [只读排查](INSTALL.md#安装后打不开或只能玩原版)
 
 <details>
-<summary>复制通用安装与修复指令</summary>
+<summary><strong>展开复制通用 AI 安装与修复指令</strong></summary>
 
 将下面整段复制到能访问本机文件的 Codex 等 AI 助手对话框。请勿在命令行执行。需要时可附上[安装教程](https://github.com/Gywikun/Until-We-Die-Downloads/blob/main/INSTALL.md)链接。
 
@@ -69,33 +67,37 @@ main 分支 INSTALL.md
 
 ### 安装步骤
 
-> 助手尚未签名。运行前请[核对来源和 SHA-256](INSTALL.md#核对-sha-256)，保持系统防护开启。
+> [!NOTE]
+> 助手尚未签名，系统可能提示“未知发布者”。运行前请[核对来源和 SHA-256](INSTALL.md#核对-sha-256)，保持系统防护开启。
 
 1. **解压**　退出游戏，保持 Steam 登录。将 ZIP **完整解压到独立空文件夹**，别在压缩包里运行。
 2. **运行**　新装双击 `Install.exe`，更新双击 `Update.exe`。助手会联网下载并校验所需文件。
 3. **安装**　选中 `Until We Die.exe` 所在的文件夹。新装点 **开始安装**，更新点 **备份并更新**。
 4. **启动**　双击 **`三关选关.bat`**。安装成功后可在游戏目录找到它。首次启动需要一些时间。
 
-**找不到目录？** 在 Steam 库右键《誓死坚守》，选 **管理 → 浏览本地文件**。把地址栏路径粘贴到助手里，无需手动复制文件。
+> [!TIP]
+> **找不到目录？** 在 Steam 库右键《誓死坚守》，选 **管理 → 浏览本地文件**，把地址栏路径粘贴到助手即可，无需手动复制文件。
+>
+> **备份与冲突**　新装会按需补齐加载器，更新会保留已有加载器。两种助手都会先备份将替换的文件和 `BepInEx\saves` 里的存档。遇到冲突请按提示处理，先不要删除原文件。
 
-**备份与冲突**　新装会按需补齐加载器，更新会保留已有加载器。两种助手都会先备份将替换的文件和 `BepInEx\saves` 里的存档。遇到冲突请按提示处理，先不要删除原文件。
-
-**[安装与排错](INSTALL.md)** · [下载失败](INSTALL.md#下载失败怎么办) · [报错](INSTALL.md#常见中文提示) · [存档](INSTALL.md#备份与恢复)
-
-[手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip)（自备加载器） · [源码](installer/)
+**[安装与排错](INSTALL.md)** · [下载失败](INSTALL.md#下载失败怎么办) · [常见报错](INSTALL.md#常见中文提示) · [备份与存档](INSTALL.md#备份与恢复) · [手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip)（自备加载器） · [源码](installer/)
 
 <sub>GitHub 的 Source code 和 Code → Download ZIP 不能用于安装。第三方修改版游戏的安全性和兼容性未经验证。</sub>
 
+---
+
 ### 选择关卡
 
-用 **`三关选关.bat`** 启动，在游戏设置中点击场景名称即可选关。第二关、第三关和母皇演练分别存档。也可以先退出游戏，再双击对应的启动脚本。
+用 **`三关选关.bat`** 启动，在游戏设置中点击场景名称即可选关。第二关、第三关和母皇演练分别存档；也可以先退出游戏，再双击对应的启动脚本。
 
-- **革命广场**　守十一夜，修桥护送平民撤离。<br>
+- **革命广场**　守十一夜，修桥护送平民撤离<br>
   `第二关·革命广场.bat`
-- **万足渡河**　守九夜，调度水路迎战驮城母皇。<br>
+- **万足渡河**　守九夜，调度水路迎战驮城母皇<br>
   `第三关·万足渡河.bat`
-- **母皇演练**　直接练习决战。<br>
+- **母皇演练**　直接练习决战<br>
   `驮城母皇·决战演练.bat`
+
+---
 
 ## 实机演示
 
@@ -117,7 +119,7 @@ https://github.com/user-attachments/assets/ca8d1f89-a01d-45ca-b42a-e19cddf72510
 
 ![狂热者握斧、举斧、下劈和倒地的八个动作姿势](https://github.com/user-attachments/assets/502f02d2-7d20-4062-b09f-c8a15a82c55d)
 
-多人贴墙前仍可能短暂重叠，严重掉帧时可能跳过部分动作。
+<sub>多人贴墙前仍可能短暂重叠，严重掉帧时可能跳过部分动作。</sub>
 
 <details>
 <summary><strong>查看封面与两关的其他改进</strong></summary>
@@ -126,21 +128,16 @@ https://github.com/user-attachments/assets/ca8d1f89-a01d-45ca-b42a-e19cddf72510
   <img width="340" src="https://github.com/user-attachments/assets/290d348f-2b54-4ce7-9952-85a4c4aff249" alt="狂热者来袭，革命广场第十夜，四名狂热者举斧冲向西墙">
 </p>
 
-**革命广场 · 多人攻城**<br>
-修复低帧率下半血的狂热者冲过攻击位置、与同伴挤在同一点的问题。断桥未修时，绕回西线的狂热者会寻找空位。
-
-**革命广场 · 挥斧动作**<br>
-连续劈砍会交替从腰侧和肩上回斧。修复破墙后画面闪回上一斧的问题，眩晕、倒地时动作衔接更自然。
-
-**革命广场 · 救援与存档**<br>
-减少因敌人延迟进场或平民短暂失联导致的撤离误判。保留最近两代清晨存档，文件短暂被占用时会重试保存。
-
-**万足渡河 · 水路与母皇**<br>
-井旁和红阀旁同步显示剩余水量。分水灯指示水流方向，浮排拦巢、弹射体被打断和母皇循水都有更清楚的动作。
+- **革命广场 · 多人攻城**　修复低帧率下半血的狂热者冲过攻击位置、与同伴挤在同一点的问题。断桥未修时，绕回西线的狂热者会寻找空位。
+- **革命广场 · 挥斧动作**　连续劈砍会交替从腰侧和肩上回斧。修复破墙后画面闪回上一斧的问题，眩晕、倒地时动作衔接更自然。
+- **革命广场 · 救援与存档**　减少因敌人延迟进场或平民短暂失联导致的撤离误判。保留最近两代清晨存档，文件短暂被占用时会重试保存。
+- **万足渡河 · 水路与母皇**　井旁和红阀旁同步显示剩余水量。分水灯指示水流方向，浮排拦巢、弹射体被打断和母皇循水都有更清楚的动作。
 
 </details>
 
-[查看更新记录](CHANGELOG.md) · [返回安装与升级](#安装与升级)
+[查看完整更新记录](CHANGELOG.md) · [返回安装与升级](#安装与升级)
+
+---
 
 ## 玩家反馈
 
@@ -149,10 +146,11 @@ https://github.com/user-attachments/assets/ca8d1f89-a01d-45ca-b42a-e19cddf72510
 - **安装问题**　请写明新装包或更新包、卡在哪一步、中文报错内容。可附游戏目录截图和 `BepInEx\LogOutput.log` 中相关的错误行。
 - **游玩问题**　请写明版本、关卡、难度、天数或夜数、操作和实际表现。反馈动作问题时，附上大致帧率、同屏人数和短视频会更容易复现。
 
-**请遮住截图和视频中的个人信息，勿公开上传个人存档或完整日志。**
+> [!CAUTION]
+> **请遮住截图和视频中的个人信息，勿公开上传个人存档或完整日志。**
 
 <details>
-<summary><strong>复制反馈模板</strong></summary>
+<summary><strong>展开复制反馈模板</strong></summary>
 
 ```text
 版本：

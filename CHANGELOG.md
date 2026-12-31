@@ -1,9 +1,15 @@
-<h1 align="center"><sub>《誓死坚守》战役扩展</sub><br>更新记录</h1>
+<a name="誓死坚守战役扩展更新记录"></a>
 
-<p align="center">
-  <a href="README.md">下载首页</a> · <a href="INSTALL.md">安装与排错</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases">所有版本</a><br>
-  <a href="#安装助手与中文启动提示">安装助手</a> · <a href="#狂热者正式版">狂热者</a> · <a href="#历史更新">历史更新</a>
-</p>
+<div align="center">
+  <h1>更新记录</h1>
+  <p><sub>《誓死坚守》战役扩展 · v1.2.1-E · 革命广场 · 万足渡河</sub></p>
+  <p>
+    <a href="README.md">下载首页</a> · <a href="https://gywikun.github.io/Until-We-Die-Downloads/">网页下载站 ↗</a> · <a href="INSTALL.md">安装与排错</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases">所有版本</a><br>
+    <sub><a href="#安装助手与中文启动提示">安装助手</a> · <a href="#狂热者正式版">狂热者正式版</a> · <a href="#历史更新">历史更新</a></sub>
+  </p>
+</div>
+
+---
 
 <a name="v121-e-安装助手与中文启动提示--2026-年-12-月-31-日"></a>
 
@@ -11,23 +17,16 @@
 
 ### 安装助手与中文启动提示
 
-<p align="center">
-  <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip"><img src="assets/install.svg" width="376" alt="下载新玩家一键安装包，首次安装或只能玩原版时选这个"></a>
-  <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip"><img src="assets/update.svg" width="376" alt="下载老玩家更新包，旧版能运行或已装好加载器时选这个"></a>
-</p>
+- **[新玩家一键安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip)**　自动查找 Steam 游戏目录，检查游戏本体，并按需获取 E 版插件、BepInEx 6 IL2CPP x64 和对应的首次启动依赖。支持将原始 ZIP 放在程序旁边安装。
+- **[老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip)**　保留现有加载器。写入前备份旧插件、同名启动脚本、安装说明和已有的 MOD 存档。遇到写入错误会尝试恢复已改动的文件。
+- **中文启动提示**　四个启动脚本增加中文提示，能指出目录放错、加载器或配置缺失、运行库不完整、插件缺失和启动失败。安装助手会对重复插件、下载失败和校验失败给出处理办法。
 
-**[新玩家一键安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip)**<br>
-新装助手自动查找 Steam 游戏目录，检查游戏本体，并按需获取 E 版插件、BepInEx 6 IL2CPP x64 和对应的首次启动依赖。支持将原始 ZIP 放在程序旁边安装。
-
-**[老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip)**<br>
-更新助手保留现有加载器。写入前备份旧插件、同名启动脚本、安装说明和已有的 MOD 存档。遇到写入错误会尝试恢复已改动的文件。
-
-**中文启动提示**<br>
-四个启动脚本增加中文提示，能指出目录放错、加载器或配置缺失、运行库不完整、插件缺失和启动失败。安装助手会对重复插件、下载失败和校验失败给出处理办法。
-
+> [!NOTE]
 > 沿用公开 E 版插件，未更改战斗、关卡或存档格式。旧版手动安装包和发布页继续保留。
 
 [安装与排错](INSTALL.md) · [校验码](INSTALL.md#核对-sha-256) · [备份与恢复](INSTALL.md#备份与恢复)
+
+---
 
 <a name="v121-e-狂热者正式版--2026-年-12-月-31-日"></a>
 
@@ -37,28 +36,28 @@
 
 本次更新集中在第二关《革命广场》的狂热者动作。攻击间隔、伤害和存档格式不变。
 
+> [!TIP]
 > **已安装 v1.2.1-E 的玩家无需重新下载。** 本次沿用原 E 版安装包，包内说明仍写着“公开测试版”。
 
-[下载原版手动安装包（需加载器）](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip)<br>
-[正式发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.1-E) · [实机演示](README.md#实机演示)
+[下载原版手动安装包（需加载器）](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip) · [正式发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.1-E) · [实机演示](README.md#实机演示)
 
 #### 问题与 E 版调整
 
 1. **帧率忽高忽低时，同一次挥斧可能突然退回前一个姿势**<br>
    让同一段挥斧按顺序向前播放，受击、中断或重新出手时单独处理。
-
 2. **接近工事时突然眩晕，角色看起来会横向跳动**<br>
    保留眩晕前的绘制位置，让画面跟随角色实际移动。
-
 3. **第一斧落下前，双手在斧柄上来回滑动**<br>
    微调命中前的握柄和肘部动作，保持斧刃落点不变。
-
 4. **四人破墙后的动作过于同步**<br>
    按站位区分收斧、回握和呼吸节奏。
 
+> [!NOTE]
 > 仍在观察多人贴墙前的短暂重叠，以及严重掉帧时跳过中间动作的情况。反馈时请注明 `1.2.1-E`、帧率、同屏人数和攻击目标。
 
 [反馈问题与建议](README.md#玩家反馈) · [返回顶部](#誓死坚守战役扩展更新记录)
+
+---
 
 <a name="v121-历史更新--2026-年-12-月-30-日"></a>
 
@@ -100,6 +99,7 @@
 - 浮排拦住驮巢群时，搬运的怪物会压肩前顶，脚边泛起浪花。弹射体在蓄力时被水打断，会溅起白沫。
 - 引流成功后，驮城母皇会抬头循水。读取已经改道的清晨存档后，母皇继续沿原路线走，不再重放引流动作。
 
+> [!NOTE]
 > 以上更新保留原有难度、波次、伤害、经济参数、操作按键和存档格式。
 
 [返回下载首页](README.md) · [反馈](README.md#玩家反馈) · [返回顶部](#誓死坚守战役扩展更新记录)

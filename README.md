@@ -3,12 +3,14 @@
 <p align="center"><strong>革命广场　·　万足渡河</strong>　｜　非官方 MOD</p>
 
 <p align="center">
-  <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip"><strong>⬇ 下载 v1.2.1-E 狂热者正式版</strong></a><br>
-  <sub>Windows x64　·　18.8 MB　·　需自备游戏本体</sub>
+  <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip"><strong>⬇ 新玩家一键安装包</strong></a>　·　<a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip"><strong>⬇ 老玩家更新包</strong></a><br>
+  <sub>v1.2.1-E 狂热者正式版　·　Windows x64　·　在线安装助手　·　需自备游戏本体</sub>
 </p>
 
+**第一次装，或之前解压后只能玩原版？** 选“新玩家一键安装包”。两个包只要下一个，每个约 20 KB。解压后运行安装助手，它会按需下载并校验文件。
+
 <p align="center">
-  <a href="#实机演示">实机视频</a> · <a href="#安装与升级">安装指南</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="#玩家反馈">玩家反馈</a>
+  <a href="#实机演示">实机视频</a> · <a href="INSTALL.md">详细安装与排错</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="#玩家反馈">玩家反馈</a>
 </p>
 
 ---
@@ -24,7 +26,7 @@
 - **破墙**　四人收斧、回握的节奏各有不同。
 
 攻击间隔、伤害和存档格式不变。  
-已安装 E 版的玩家无需重复下载。
+已装 E 版且能正常游玩，可继续使用。想换成中文报错启动脚本，可运行更新包。
 
 <br clear="both">
 
@@ -59,31 +61,20 @@ https://github.com/user-attachments/assets/ca8d1f89-a01d-45ca-b42a-e19cddf72510
 
 ## 安装与升级
 
-首次安装需要《誓死坚守》（Until We Die）Windows x64 原版游戏和 BepInEx 6 IL2CPP x64。
+| 你的情况 | 下载一个即可 | 解压后运行 |
+| --- | --- | --- |
+| Steam 原版、首次安装、只有 BepInEx 文件夹或缺少加载器 | [新玩家一键安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip) | `Install.exe` → 开始安装 |
+| 旧版 MOD 已能运行，或已装好 BepInEx 6 IL2CPP x64 | [老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip) | `Update.exe` → 备份并更新 |
 
-> ⚠️ **游戏本体 · 第三方破解版风险提示**
->
-> [byrutgame.org 的《誓死坚守》页面（俄文）](https://byrutgame.org/17594-until-we-die.html) 将 2021.07.01 版标为内置破解补丁的版本。该站文件的安全性及其与本 MOD 的兼容性均未经核验，建议通过官方渠道获取游戏。
+1. 退出游戏，保持 Steam 登录。将所选 ZIP **完整解压到独立空文件夹**。不要在压缩软件里直接运行，也不用把文件拖进游戏目录。
+2. 双击对应程序，核对路径。没有自动找到时，在 Steam 库右键《誓死坚守》，选 **管理 → 浏览本地文件**，选中能看到 `Until We Die.exe` 的文件夹。
+3. 点击安装或更新。成功后，在游戏目录双击 **`三关选关.bat`**，进入游戏设置，点击场景名称切换关卡。首次启动生成文件需要一些时间。
 
-1. 首次安装 BepInEx 后，运行一次游戏完成初始化，然后退出。
-2. 如已装过旧版，将旧插件、启动脚本和整个 `BepInEx/saves` 目录备份到游戏目录外。请保留原存档，插件目录及其子目录中只留一份 `UntilWeDie.StoryExpansion.dll`。
-3. 下载页面顶部的完整 MOD 包，保留文件夹结构，完整解压到 `Until We Die.exe` 所在目录。
-4. 双击 `三关选关.bat` 或所需关卡的启动文件。更多操作见包内的 `安装与游玩说明.txt`。
+新装助手可按需下载加载器和首次启动依赖。更新助手保留已安装的加载器。两者都会先备份将替换的文件和已有的 `BepInEx\saves` 存档。如果遇到冲突，请按中文提示操作，先不要删除原文件。
 
-请下载文件名含 `win-x64` 的 ZIP。GitHub 自动生成的 `Source code` 压缩包只含下载站文档，不能用于安装。
+**[下载失败、校验码和存档恢复](INSTALL.md)** · [保留的 E 版手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip)（需自备加载器）· [安装助手源码](installer/)
 
-<details>
-<summary><strong>核对安装包和插件版本</strong>　SHA-256</summary>
-
-正式版沿用原 E 版安装包，包内说明仍写着“公开测试版”。插件管理器显示 `1.2.1`。请核对插件文件 `UntilWeDie.StoryExpansion.dll` 的 SHA-256，E 版以 `087793C6` 开头。
-
-`Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip` 的 SHA-256
-
-```text
-D391279045C9D2818530CB6FD47B2B57E676264E9462C5D8E4BE2ECD6E924317
-```
-
-</details>
+安装程序尚未进行代码签名。请通过本页核对下载来源与 SHA-256，保留系统防护。请使用合法的原版游戏，第三方修改版的安全性和兼容性未经验证。GitHub 的 `Source code` 和 `Code → Download ZIP` 均不适用于安装。
 
 ### 选择关卡
 
@@ -100,7 +91,9 @@ D391279045C9D2818530CB6FD47B2B57E676264E9462C5D8E4BE2ECD6E924317
 
 登录 GitHub 后，可在 [玩家留言页](https://github.com/Gywikun/Until-We-Die-Downloads/commit/57a00e0bdc34305ccc154713f2f3fbd20511573a) 下方留言，也可以在你看到这个 MOD 的原帖下回复。欢迎分享通关体验，尤其想知道哪一夜压力最大、哪里看不懂提示，或者哪只怪物的动作让你觉得奇怪。
 
-遇到问题时，请尽量写明**版本、关卡、难度、第几天或第几夜、当时做了什么、实际发生了什么**。如果是动作问题，附上大致帧率、同屏人数和一段短视频，会更容易复现。
+安装问题请注明使用的是新装包还是更新包、卡在哪一步，以及中文报错内容。可附带打码的游戏目录截图和 `BepInEx\LogOutput.log` 中相关的错误行。
+
+游玩问题请尽量写明**版本、关卡、难度、第几天或第几夜、当时做了什么、实际发生了什么**。如果是动作问题，附上大致帧率、同屏人数和一段短视频，会更容易复现。
 
 > 可以复制填写　版本 ____ ｜ 关卡与难度 ____ ｜ 天数或夜数 ____ ｜ 触发步骤 ____ ｜ 实际表现 ____ ｜ 建议 ____
 

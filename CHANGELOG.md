@@ -2,9 +2,20 @@
 
 [返回下载首页](README.md) · [所有版本](https://github.com/Gywikun/Until-We-Die-Downloads/releases) · [反馈问题与建议](README.md#玩家反馈)
 
+## v1.2.1-E 安装助手与中文启动提示 · 2026 年 12 月 31 日
+
+[新玩家一键安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip) · [老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip) · [安装与排错](INSTALL.md)
+
+- 新装助手自动查找 Steam 游戏目录，检查游戏本体，并按需获取 E 版插件、BepInEx 6 IL2CPP x64 和对应的首次启动依赖。支持将原始 ZIP 放在程序旁边安装。
+- 更新助手保留现有加载器。写入前备份旧插件、同名启动脚本、安装说明和已有的 MOD 存档。遇到写入错误会尝试恢复已改动的文件。
+- 四个启动脚本增加中文提示，能指出目录放错、加载器或配置缺失、运行库不完整、插件缺失和启动失败。安装助手会对重复插件、下载失败和校验失败给出处理办法。
+- 沿用公开 E 版插件，未更改战斗、关卡或存档格式。旧版手动安装包和发布页继续保留。
+
+---
+
 ## v1.2.1-E 狂热者正式版 · 2026 年 12 月 31 日
 
-[下载 Windows x64 完整 MOD 包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip) · [正式发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.1-E)
+[下载原版手动安装包（需加载器）](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip) · [正式发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.1-E)
 
 本次更新集中在第二关《革命广场》的狂热者动作。攻击间隔、伤害和存档格式不变。
 

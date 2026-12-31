@@ -8,7 +8,11 @@
 
 **[下载 v1.2.1-E 狂热者公开测试版 · Windows x64 · 18.8 MB](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip)**　·　[测试版发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.1-E)
 
-E 版是完整安装包，可直接安装。想体验狂热者动作调整的玩家可选 E 版，其他玩家可继续使用上方的 v1.2.1 正式版。两版只装一个，切换前请先备份插件和存档。
+上面两个下载包均为完整 MOD，不含游戏本体。已装好游戏和 BepInEx 6 IL2CPP x64 的玩家只需选一个包，无需重复下载本体。想体验狂热者动作调整可直接安装 E 版，切换版本前请备份插件和存档。
+
+> ⚠️ **游戏本体 · 第三方破解版风险提示**
+>
+> [byrutgame.org 的《誓死坚守》页面（俄文）](https://byrutgame.org/17594-until-we-die.html) 将 2021.07.01 版标为内置破解补丁的版本。该站文件的安全性及其与本 MOD 的兼容性均未经核验，建议通过官方渠道获取游戏。
 
 ## v1.2.1 修复和更新了什么
 

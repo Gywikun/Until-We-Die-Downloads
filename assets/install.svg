@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="104" viewBox="-6 0 388 104" role="img" aria-labelledby="title">
+  <title id="title">下载新玩家一键安装包，适用于首次安装或解压后只能玩原版</title>
+  <defs>
+    <linearGradient id="panel">
+      <stop stop-color="#39272a"/>
+      <stop offset="1" stop-color="#201c27"/>
+    </linearGradient>
+  </defs>
+  <g shape-rendering="crispEdges">
+    <path fill="#130f18" d="M6 0H370V6H376V94H370V100H6V94H0V6H6Z"/>
+    <path fill="url(#panel)" d="M7 2H369V7H374V89H369V94H7V89H2V7H7Z"/>
+    <path fill="#ffbf60" d="M7 2H91V5H7ZM2 7H5V89H2Z"/>
+    <path fill="#935932" d="M7 91H369V94H7Z"/>
+    <path fill="#9b673b" d="M98 2H104L101 5H95ZM108 2H114L111 5H105ZM118 2H124L121 5H115Z"/>
+    <path fill="#a85b27" d="M301 24H352V29H357V73H352V78H301V73H296V29H301Z"/>
+    <path fill="#ffbb56" d="M301 19H352V24H357V68H352V73H301V68H296V24H301Z"/>
+    <path fill="#ffe2a0" d="M301 19H352V23H301Z"/>
+    <path fill="#342124" d="M323 29H330V43H338V47H334V51H330V55H323V51H319V47H315V43H323ZM311 54H316V59H337V54H342V64H311Z"/>
+  </g>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+    <text x="22" y="43" fill="#ffd188" font-size="23" font-weight="700">新玩家一键安装包</text>
+    <text x="22" y="73" fill="#fff2df" font-size="17">首次安装，或解压后只能玩原版</text>
+  </g>
+</svg>

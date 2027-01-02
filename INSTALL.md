@@ -1,8 +1,8 @@
 <div align="center">
   <h1>安装与排错</h1>
-  <p><sub>《誓死坚守》战役扩展 · v1.2.2 · Windows x64 · Steam</sub></p>
+  <p><sub>《誓死坚守》战役扩展 · v1.2.3 · Windows x64 · Steam</sub></p>
   <p>
-    <a href="README.md">下载首页</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.2">正式发布页 ↗</a> · <a href="#第三步进入-mod">选关</a> · <a href="#交给-ai-处理">AI 指令</a> · <a href="CHANGELOG.md">更新记录</a><br>
+    <a href="README.md">下载首页</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.3">正式发布页 ↗</a> · <a href="#第三步进入-mod">选关</a> · <a href="#交给-ai-处理">AI 指令</a> · <a href="CHANGELOG.md">更新记录</a><br>
     <sub><a href="#下载失败怎么办">下载失败</a> · <a href="#常见中文提示">常见报错</a> · <a href="#备份与恢复">恢复存档</a> · <a href="#核对-sha-256">校验码</a></sub>
   </p>
 </div>
@@ -11,20 +11,20 @@
 
 ## 第一步　选一个包
 
-**只需选一个包**（约 21 KB）。助手会联网下载并校验所需文件。
+**只需选一个包**（约 22 KB）。助手会联网下载并校验所需文件。
 
-- **[新装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Install-v1.2.2-win-x64-Web.zip)**　第一次安装，或解压后从未成功进入 MOD。
-- **[更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Update-v1.2.2-win-x64-Web.zip)**　旧版 MOD 能运行，或已装好 BepInEx 6 IL2CPP x64。
+- **[新装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.3/packages/v1.2.3/UntilWeDie-Install-v1.2.3-win-x64-Web.zip)**　第一次安装，或解压后从未成功进入 MOD。
+- **[更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.3/packages/v1.2.3/UntilWeDie-Update-v1.2.3-win-x64-Web.zip)**　旧版 MOD 能运行，或已装好 BepInEx 6 IL2CPP x64。
 
 > [!TIP]
 > **只有 `BepInEx` 文件夹？** 可能仍缺少加载器。保留现有文件，用新装包检查。以前能玩、更新后才进原版，请看[启动排查](#安装成功但只能进原版)。
 >
-> **已装旧版？** 下载 1.2.2 更新包，旧助手不会自动换版。先退出游戏，把旧插件、脚本和整个 `BepInEx/saves` 备份到游戏目录外。
+> **已装旧版？** 下载 1.2.3 更新包，旧助手不会自动换版。想保留当天进度，请等下次清晨存档成功后退出游戏，把旧插件、脚本和整个 `BepInEx/saves` 备份到游戏目录外。
 
 ### 运行前检查
 
 - **环境**　自备 Steam 正版游戏、Windows x64 和 .NET Framework 4.7.2 或更高版本。
-- **下载量**　1.2.2 插件包约 18.8 MB，新装另需加载器与 Unity 基础库约 41.8 MB，完整新装合计约 60.6 MB。
+- **下载量**　1.2.3 插件包约 18.8 MB，新装另需加载器与 Unity 基础库约 41.8 MB，完整新装合计约 60.6 MB。
 - **来源**　请用上面的下载入口。GitHub 的 `Source code` 和 `Code → Download ZIP` 不能用于安装。
 
 > [!NOTE]
@@ -72,9 +72,19 @@
 > [!TIP]
 > 第二关、第三关和演练分别存档。想保留进度，请勿点击 **重新开始**。直接在 Steam 点“开始游戏”可能沿用上一次原版进度。
 
+### 第二关在绞盘旁按 E 没反应怎么办
+
+**修复《革命广场》绞盘西侧按 E 无法开工的问题。** 之前站在提示区靠西的位置，虽然已经能看到 E 和价格，队尾的工程兵却可能停在工地外。现在指挥官在提示区停稳后，附近正在跟随的工程兵会主动走近绞盘。
+
+1. 修好西站手摇车，把供电机升到 **2 级**，备好 **8 份废料**。
+2. 集结空闲的黄帽工程兵，走到断桥西端的红色信号灯柱旁。看到 **E** 和价格后停步，等工程兵到场站稳，再轻按一次 **E**。如果按早了，到位后再按一次。
+3. 白天和夜间都能开工。一人约 16 秒，两人约 10 秒。工程兵全部离开会停工，带人回来可续修。**开工只扣一次废料**。通桥后留意东侧来敌。
+
+升级后仍无法施工，请先确认这次启动的日志显示 **1.2.3**。救出西货场两人不等于已满足手摇车和供电机的开工条件。请记录绞盘旁的提示文字、工程兵站位及是否已经付料，方便排查。
+
 ### 第二关没有弹出特训怎么办
 
-1. 确认进入了《革命广场》，并核对本次启动日志显示 **1.2.2**。旧 E 版会拦截原版特训面板。
+1. 确认进入了《革命广场》，并核对本次启动日志显示 **1.2.3**。旧 E 版会拦截原版特训面板。
 2. 选好难度，在安全的白天等约 5 秒，按面板提示用 **Q 或 E** 二选一。面板打开时游戏时钟暂停。伊万和安娜共用首组五张卡，每局随机展示两张，**“战斗训练”并非每局都会出现**。
 3. 夜间、还有敌人或手摇车和救援尚未结算时，选择会延后。一次达成多个条件时，选完松开按键，下一组会依次出现。
 
@@ -89,8 +99,8 @@
 > [!IMPORTANT]
 > **安装助手 ZIP 要解压，补下载的依赖 ZIP 不要解压。** 只下载报错中缺少的那一项。
 
-- **[下载战役扩展 1.2.2 插件](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.2/Winter-Crossing-v1.2.2-win-x64-5639F164.zip)**　新装或更新时提示战役扩展下载失败。<br>
-  `Winter-Crossing-v1.2.2-win-x64-5639F164.zip`
+- **[下载战役扩展 1.2.3 插件](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.3/Winter-Crossing-v1.2.3-win-x64-000E574D.zip)**　新装或更新时提示战役扩展下载失败。<br>
+  `Winter-Crossing-v1.2.3-win-x64-000E574D.zip`
 - **[下载 BepInEx 6 加载器](https://builds.bepinex.dev/projects/bepinex_be/794/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794%2B54792c7.zip)**　新装缺少加载器时用，请保留文件名中的 `+`。<br>
   `BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794+54792c7.zip`
 - **[下载 Unity 2019.4.26 基础库](https://unity.bepinex.dev/libraries/2019.4.26.zip)**　仅在新装提示缺少这个版本时使用，其他 Unity 版本由加载器在首次启动时处理。<br>
@@ -118,13 +128,13 @@
 3. 搜索下面这行加载记录：
 
 ```text
-Loading [Until We Die Story Expansion 1.2.2]
+Loading [Until We Die Story Expansion 1.2.3]
 ```
 
 如果没有新日志，先[检查加载器](#加载器)；有新日志但找不到加载记录，再[检查插件](#战役扩展插件)。
 
 > [!NOTE]
-> **仍显示 1.2.1？**　确认使用的是 1.2.2 的安装或更新助手，检查游戏目录和最新日志时间，再[核对已安装的插件](#已安装的插件)。
+> **仍显示旧版本？**　确认使用的是 1.2.3 的安装或更新助手，检查游戏目录和最新日志时间，再[核对已安装的插件](#已安装的插件)。
 
 ### 游戏目录与权限
 
@@ -160,7 +170,7 @@ Loading [Until We Die Story Expansion 1.2.2]
 写入前，助手会备份已有的目标插件、同名启动脚本、安装说明和 `BepInEx\saves` 内的文件。复制失败会停止安装。助手不会改写存档，备份范围不含 Steam 云存档或其他 MOD 的独立数据。
 
 > [!IMPORTANT]
-> 1.2.2 记录第二关特训进度。退回旧版时，请成套还原升级前的插件、脚本和配套存档，避免旧插件写入新版进度。
+> 从 1.2.2 起，清晨存档会记录第二关特训进度。退回旧版时，请成套还原升级前的插件、脚本和配套存档，避免旧插件写入新版进度。
 
 ### 写入中断或未能全部还原
 
@@ -183,17 +193,17 @@ Get-FileHash -Algorithm SHA256 -Path *.zip
 
 ### 两个安装助手
 
-- **新装包** · `UntilWeDie-Install-v1.2.2-win-x64-Web.zip`<br>
-  `50845739F14691570E9BBA64DABB7AA1D2421A3E207972708D8ED3D89CBF044A`
-- **更新包** · `UntilWeDie-Update-v1.2.2-win-x64-Web.zip`<br>
-  `3D53BC5D4B20B3059DC350B9E332BE82B3E0CBD8EB56A8699DAF11358212E4F8`
+- **新装包** · `UntilWeDie-Install-v1.2.3-win-x64-Web.zip`<br>
+  `19979D1CF966A426C9E881109B0C3FB4AB6F6FD008943EA4DE9610AFF2704524`
+- **更新包** · `UntilWeDie-Update-v1.2.3-win-x64-Web.zip`<br>
+  `C092DA55DEA6C4C8E38A674F0CF58A0B2CF6B17AEA2007FE885AC6224CAA32BC`
 
 [返回安装步骤](#第二步确认游戏位置) · [重新选包](#第一步选一个包)
 
 ### 补下载的 ZIP
 
-- **1.2.2 插件原包**<br>
-  `4EB7EB067CF02EF7CE28F90AF47551EB9E3740FDFF60CC1E7F3D07FD040F7976`
+- **1.2.3 插件原包**<br>
+  `70990AEDBAD0B97C56D8E1864A979A065B5F01A4ACFAA4B4961C6349FDBFB238`
 - **BepInEx 6 构建 794**<br>
   `0DB23E255F957D8C8E1EB5FA4C3A02487B14B9440EB2864ABF30E9EC76CA1F60`
 - **Unity 2019.4.26 基础库**<br>
@@ -210,7 +220,7 @@ Get-FileHash -Algorithm SHA256 -Path .\UntilWeDie.StoryExpansion.dll
 ```
 
 - **`UntilWeDie.StoryExpansion.dll`**<br>
-  `5639F1646F23888C66B3957B7A37D29AC0E24DDB5A7C063C4CB934A7F94C7BA2`
+  `000E574D2C4728B8F396BEDC2A420E83E36D7AA267C60AB4C11FCF3AA95699E8`
 
 [返回插件排查](#战役扩展插件) · [启动选关](#第三步进入-mod)
 

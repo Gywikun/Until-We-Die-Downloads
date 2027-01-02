@@ -1,12 +1,12 @@
 <div align="center">
   <h1>誓死坚守 · 战役扩展</h1>
   <p><strong>革命广场 · 万足渡河</strong></p>
-  <p><sub>非官方 MOD · v1.2.2 正式版 · Windows x64 · Steam</sub></p>
+  <p><sub>非官方 MOD · v1.2.3 正式版 · Windows x64 · Steam</sub></p>
   <p>
-    <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Install-v1.2.2-win-x64-Web.zip"><strong>新玩家安装包</strong></a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Update-v1.2.2-win-x64-Web.zip"><strong>老玩家更新包</strong></a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.2"><strong>正式发布页 ↗</strong></a>
+    <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.3/packages/v1.2.3/UntilWeDie-Install-v1.2.3-win-x64-Web.zip"><strong>新玩家安装包</strong></a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.3/packages/v1.2.3/UntilWeDie-Update-v1.2.3-win-x64-Web.zip"><strong>老玩家更新包</strong></a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.3"><strong>正式发布页 ↗</strong></a>
   </p>
   <p>
-    <sub><a href="#安装与升级">步骤</a> · <a href="#training">特训</a> · <a href="#选择关卡">选关</a> · <a href="#实机演示">视频</a> · <a href="INSTALL.md">教程</a> · <a href="CHANGELOG.md">更新</a> · <a href="#玩家反馈">反馈</a></sub>
+    <sub><a href="#安装与升级">步骤</a> · <a href="#bridge">修桥</a> · <a href="#training">特训</a> · <a href="#选择关卡">选关</a> · <a href="#实机演示">视频</a> · <a href="INSTALL.md">教程</a> · <a href="CHANGELOG.md">更新</a> · <a href="#玩家反馈">反馈</a></sub>
   </p>
 </div>
 
@@ -14,12 +14,12 @@
 
 ## 安装与升级
 
-**只需下载一个包**（约 21 KB）。需自备 Steam 正版游戏和 Windows x64 系统。
+**只需下载一个包**（约 22 KB）。需自备 Steam 正版游戏和 Windows x64 系统。
 
-- **[新玩家一键安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Install-v1.2.2-win-x64-Web.zip)**　首次安装、缺少加载器，或只有 `BepInEx` 文件夹。
-- **[老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Update-v1.2.2-win-x64-Web.zip)**　旧版 MOD 能运行，或已装好 BepInEx 6 IL2CPP x64。
+- **[新玩家一键安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.3/packages/v1.2.3/UntilWeDie-Install-v1.2.3-win-x64-Web.zip)**　首次安装、缺少加载器，或只有 `BepInEx` 文件夹。
+- **[老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.3/packages/v1.2.3/UntilWeDie-Update-v1.2.3-win-x64-Web.zip)**　旧版 MOD 能运行，或已装好 BepInEx 6 IL2CPP x64。
 
-**从 1.2.1-E 升级**　请重新下载上面的 **老玩家更新包**。旧助手只能安装旧版。退出游戏，备份旧插件、启动脚本和整个 `BepInEx/saves`，再更新。保留旧局请勿点“重新开始”。
+**从 1.2.2 或更早版本升级**　请重新下载上面的 **老玩家更新包**。旧助手只能安装旧版。想保留当天进度，请等下次清晨存档成功后退出游戏，备份旧插件、启动脚本和整个 `BepInEx/saves`，再更新。保留旧局请勿点“重新开始”。
 
 <!-- 后续调整首页排版时，请保留此俄文链接和风险提示，始终直接显示。 -->
 
@@ -80,7 +80,7 @@ main 分支 INSTALL.md
 >
 > **备份与冲突**　新装会按需补齐加载器，更新会保留已有加载器。两种助手都会先备份将替换的文件和 `BepInEx\saves` 里的存档。遇到冲突请按提示处理，先不要删除原文件。
 
-**[安装与排错](INSTALL.md)** · [下载失败](INSTALL.md#下载失败怎么办) · [常见报错](INSTALL.md#常见中文提示) · [备份与存档](INSTALL.md#备份与恢复) · [手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.2/Winter-Crossing-v1.2.2-win-x64-5639F164.zip)（自备加载器） · [安装助手源码](installer/)
+**[安装与排错](INSTALL.md)** · [下载失败](INSTALL.md#下载失败怎么办) · [常见报错](INSTALL.md#常见中文提示) · [备份与存档](INSTALL.md#备份与恢复) · [手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.3/Winter-Crossing-v1.2.3-win-x64-000E574D.zip)（自备加载器） · [安装助手源码](installer/)
 
 <sub>GitHub 的 Source code 和 Code → Download ZIP 不能用于安装。第三方修改版游戏的安全性和兼容性未经验证。</sub>
 
@@ -99,9 +99,17 @@ main 分支 INSTALL.md
 
 ---
 
+<a name="bridge"></a>
+
+## 1.2.3 修复了什么
+
+**修复《革命广场》绞盘西侧按 E 无法开工的问题。** 之前站在提示区靠西的位置，虽然已经能看到 E 和价格，队尾的工程兵却可能停在工地外。现在指挥官在提示区停稳后，附近正在跟随的工程兵会主动走近绞盘。
+
+修好西站手摇车、把供电机升到 2 级后，带工程兵和 **8 份废料** 到断桥西端。等他到场站稳，再按 **E**。已付料的工程带人回来就能继续。[修桥步骤和旧档说明](CHANGELOG.md#v123)
+
 <a name="training"></a>
 
-## 1.2.2 更新了什么
+## 保留 1.2.2 的特训与性能优化
 
 **《革命广场》恢复原版特训。** 选好难度，在安全的白天等约 5 秒，按面板提示用 **Q 或 E** 二选一。面板打开时游戏时钟暂停。伊万和安娜共用首组五张卡，每局随机展示两张，**“战斗训练”并非每局都会出现**。
 

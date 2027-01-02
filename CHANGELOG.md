@@ -2,12 +2,32 @@
 
 <div align="center">
   <h1>更新记录</h1>
-  <p><sub>《誓死坚守》战役扩展 · v1.2.2 · 革命广场 · 万足渡河</sub></p>
+  <p><sub>《誓死坚守》战役扩展 · v1.2.3 · 革命广场 · 万足渡河</sub></p>
   <p>
-    <a href="README.md">下载首页</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.2">正式发布页 ↗</a> · <a href="INSTALL.md">安装与排错</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases">所有版本</a><br>
-    <sub><a href="#v122">1.2.2 特训与性能</a> · <a href="#安装助手与中文启动提示">安装助手</a> · <a href="#狂热者正式版">狂热者正式版</a> · <a href="#历史更新">历史更新</a></sub>
+    <a href="README.md">下载首页</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.3">正式发布页 ↗</a> · <a href="INSTALL.md">安装与排错</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases">所有版本</a><br>
+    <sub><a href="#v123">1.2.3 修桥</a> · <a href="#v122">1.2.2 特训与性能</a> · <a href="#安装助手与中文启动提示">安装助手</a> · <a href="#狂热者正式版">狂热者正式版</a> · <a href="#历史更新">历史更新</a></sub>
   </p>
 </div>
+
+---
+
+<a name="v123"></a>
+
+## v1.2.3 <sub>· 2027 年 1 月 2 日</sub>
+
+[老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.3/packages/v1.2.3/UntilWeDie-Update-v1.2.3-win-x64-Web.zip) · [新玩家安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.3/packages/v1.2.3/UntilWeDie-Install-v1.2.3-win-x64-Web.zip) · [正式发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.3) · [校验码](INSTALL.md#核对-sha-256)
+
+**修复《革命广场》绞盘西侧按 E 无法开工的问题。** 之前站在提示区靠西的位置，虽然已经能看到 E 和价格，队尾的工程兵却可能停在工地外。现在指挥官在提示区停稳后，附近正在跟随的工程兵会主动走近绞盘。
+
+1. 修好西站手摇车，把供电机升到 **2 级**，备好 **8 份废料**。
+2. 集结空闲的黄帽工程兵，走到断桥西端的红色信号灯柱旁。看到 **E** 和价格后停步，等工程兵到场站稳，再轻按一次 **E**。如果按早了，到位后再按一次。
+3. 白天和夜间都能开工。一人约 16 秒，两人约 10 秒。工程兵全部离开会停工，带人回来可续修。**开工只扣一次废料**。通桥后留意东侧来敌。
+
+保留 1.2.2 的 17 张特训卡和性能优化。修桥费用、施工时间、救援条件、敌人数量和武器效果均未调整。
+
+**可继续旧局。** 想保留当天进度，请等下一次清晨存档成功后退出。更新前把旧插件、启动脚本和整个 `BepInEx/saves` 备份到游戏目录外。进入原关卡后不要点“重新开始”。如需回退，请成套还原升级前的插件、脚本和存档。
+
+已安装 1.2.2 或更早版本，请重新下载本次更新包。旧助手只安装对应的旧版本。
 
 ---
 

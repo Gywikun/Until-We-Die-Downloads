@@ -2,18 +2,23 @@
 
 玩家请使用[下载首页](../README.md)中的两个安装助手之一。遇到问题请先看[安装与排错](../INSTALL.md)。
 
-此目录是 Windows 安装助手的源码和启动脚本测试。它不包含游戏本体、战役插件源码或第三方运行库。程序按需获取已发布的 1.2.2 插件和官方依赖，并核对固定的 SHA-256。老玩家模式不安装加载器。
+此目录是 Windows 安装助手的源码和启动脚本测试。它不包含游戏本体、战役插件源码或第三方运行库。程序按需获取已发布的 1.2.3 插件和官方依赖，并核对固定的 SHA-256。老玩家模式不安装加载器。
 
 ## 本地构建
 
-在 Windows x64 上准备 Python 3、.NET Framework 4.7.2 或更新版本及 Framework64 的 C# 编译器。下载[1.2.2 手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.2/Winter-Crossing-v1.2.2-win-x64-5639F164.zip)到当前目录。打开 PowerShell，执行以下命令。
+在 Windows x64 上准备 Python 3、.NET Framework 4.7.2 或更新版本及 Framework64 的 C# 编译器。下载[1.2.3 手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.3/Winter-Crossing-v1.2.3-win-x64-000E574D.zip)到当前目录。打开 PowerShell，执行以下命令。
 
 ```powershell
 python -B test_launchers.py
-python -B build.py .\Winter-Crossing-v1.2.2-win-x64-5639F164.zip
+python -B build.py .\Winter-Crossing-v1.2.3-win-x64-000E574D.zip
 ```
 
 构建脚本在 `build` 生成安装和更新两组 ZIP。文件名带 `-Web` 的是下载首页使用的在线助手。其余 ZIP 附带通过校验的插件 DLL，均未包含第三方加载器。编译时间等元数据可能影响本地构建的哈希。验证发布包时请使用[安装教程](../INSTALL.md)里的校验值。
+
+## 1.2.3 验证范围
+
+- 新装和更新助手固定校验 1.2.3 手动包、插件的 SHA-256 和插件字节数。两个 Web 包各含一个程序和一份说明。
+- 在隔离目录中检查新装、从 1.2.1、1.2.1-E 和 1.2.2 更新、重复更新、备份、损坏包、重复插件、缺少加载器及写入失败后的回退。四个入口使用模拟程序核对启动参数。
 
 ## 1.2.2 验证范围
 

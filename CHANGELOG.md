@@ -2,12 +2,52 @@
 
 <div align="center">
   <h1>更新记录</h1>
-  <p><sub>《誓死坚守》战役扩展 · v1.2.1-E · 革命广场 · 万足渡河</sub></p>
+  <p><sub>《誓死坚守》战役扩展 · v1.2.2 · 革命广场 · 万足渡河</sub></p>
   <p>
-    <a href="README.md">下载首页</a> · <a href="https://gywikun.github.io/Until-We-Die-Downloads/">网页下载站 ↗</a> · <a href="INSTALL.md">安装与排错</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases">所有版本</a><br>
-    <sub><a href="#安装助手与中文启动提示">安装助手</a> · <a href="#狂热者正式版">狂热者正式版</a> · <a href="#历史更新">历史更新</a></sub>
+    <a href="README.md">下载首页</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.2">正式发布页 ↗</a> · <a href="INSTALL.md">安装与排错</a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases">所有版本</a><br>
+    <sub><a href="#v122">1.2.2 特训与性能</a> · <a href="#安装助手与中文启动提示">安装助手</a> · <a href="#狂热者正式版">狂热者正式版</a> · <a href="#历史更新">历史更新</a></sub>
   </p>
 </div>
+
+---
+
+<a name="v122"></a>
+
+## v1.2.2 <sub>· 2027 年 1 月 2 日</sub>
+
+[老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Update-v1.2.2-win-x64-Web.zip) · [新玩家安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Install-v1.2.2-win-x64-Web.zip) · [正式发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.2) · [校验码](INSTALL.md#核对-sha-256)
+
+已经安装 1.2.1-E 的玩家请下载本次更新包。旧助手仍会安装旧版。保留狂热者的动作改进、三关选关和母皇决战演练入口。
+
+### 《革命广场》恢复特训
+
+选好难度，在安全的白天等约 5 秒，按面板提示用 **Q 或 E** 二选一。面板打开时游戏时钟暂停。伊万和安娜共用首组五张卡，每局随机展示两张，**“战斗训练”并非每局都会出现**。
+
+共 **7 组、17 张卡，每局最多选 8 次**。第二关没有启用原版升降机，对应补给改在燃料库救援后发放。第一关的解锁记录和第三关的玩法保持独立。
+
+| 何时获得 | 可以选什么 |
+| --- | --- |
+| 开局已有一级供电机 | 从巧舌如簧、领袖、战斗训练、避难所网络、工程学方法中随机展示两张 |
+| 供电机升至二级 | 科学方法、工业生产 |
+| 供电机升至三级 | 强化边界、火焰陷阱 |
+| 建成主仓库 | 整理物资、路障 |
+| 同时保有四面墙，含初始墙 | 闪光陷阱、铁丝网 |
+| 守完第 5 夜和第 8 夜 | 各选一次难民或贮存物资，两次可选同一项 |
+| 在燃料库救出喷火兵 | 民用补给、贮存军备 |
+
+夜间、还有敌人或手摇车和救援尚未结算时，选择会延后。一次达成多个条件时，选完松开按键，下一组会依次出现。
+
+### 第二关性能优化
+
+减少断桥检查、手摇车人员统计和巡查对同一批角色的重复搜索，提前准备首次清晨保存所需的部分数据。两位主角都能受益。保留伊万爆炸弹的效果、攻速和伤害，敌人数量、画质和帧率设置不变。
+
+对照测试中未复现伊万独有的持续掉帧。大量敌人同时死亡或清晨保存时，仍可能短暂停顿。
+
+### 旧档与回退
+
+**不用重开。** 旧晨档按可确认的建筑、守夜和营救进度补发选择。已经拆掉且没留下记录的建筑无法追溯。选择随下一次成功的清晨存档保存，此前退出会回到上一份晨档。
+
+退出游戏后，先把旧插件、启动脚本和整个 `BepInEx/saves` 备份到游戏目录外。如需退回旧版，请一起恢复升级前的插件和对应存档，避免用旧版写入新进度。
 
 ---
 
@@ -37,7 +77,7 @@
 本次更新集中在第二关《革命广场》的狂热者动作。攻击间隔、伤害和存档格式不变。
 
 > [!TIP]
-> **已安装 v1.2.1-E 的玩家无需重新下载。** 本次沿用原 E 版安装包，包内说明仍写着“公开测试版”。
+> **历史说明**　当时沿用原 E 版安装包，包内说明仍写着“公开测试版”。如需特训，请使用[1.2.2 更新包](#v122)。
 
 [下载原版手动安装包（需加载器）](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip) · [正式发布页](https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.1-E) · [实机演示](README.md#实机演示)
 

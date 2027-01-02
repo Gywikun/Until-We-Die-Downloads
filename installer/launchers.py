@@ -1,4 +1,4 @@
-"""Produce the four E-edition player shortcuts. No game install is needed."""
+"""Produce the four campaign player shortcuts. No game install is needed."""
 from pathlib import Path
 
 LAUNCHERS = {

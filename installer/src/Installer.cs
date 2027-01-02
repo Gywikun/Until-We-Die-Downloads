@@ -18,8 +18,8 @@ using Microsoft.Win32;
 using F = System.IO.File;
 using D = System.IO.Directory;
 using P = System.IO.Path;
-[assembly:AssemblyVersion("1.2.1.1")]
-[assembly:AssemblyTitle("Until We Die · 战役扩展 E 版安装助手")]
+[assembly:AssemblyVersion("1.2.2.0")]
+[assembly:AssemblyTitle("Until We Die · 战役扩展 1.2.2 版安装助手")]
 [assembly:AssemblyProduct("Until We Die Story Expansion")]
 public sealed class Installer {
 #if FRESH
@@ -29,14 +29,14 @@ public sealed class Installer {
 #endif
     public const string Exe="Until We Die.exe", Plugin="UntilWeDie.StoryExpansion.dll";
     public const string PluginPath=@"BepInEx\plugins\StoryExpansion\"+Plugin;
-    public const string PluginHash="087793C6AB9430609647A72CE8D961CE224AFDDB73E1A82EB4769401A46B40F7";
+    public const string PluginHash="5639F1646F23888C66B3957B7A37D29AC0E24DDB5A7C063C4CB934A7F94C7BA2";
     const string Ldr="BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794+54792c7.zip";
     const string LdrHash="0DB23E255F957D8C8E1EB5FA4C3A02487B14B9440EB2864ABF30E9EC76CA1F60";
     const string Lib="2019.4.26.zip";
     const string LibHash="DD6CFB2DB198030CDA1AFC09CA0B3346A7C810B4CF40429F829834C98FF9503F";
-    const string Mod="Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip";
-    const string ModHash="D391279045C9D2818530CB6FD47B2B57E676264E9462C5D8E4BE2ECD6E924317";
-    const string Release="https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/";
+    const string Mod="Winter-Crossing-v1.2.2-win-x64-5639F164.zip";
+    const string ModHash="4EB7EB067CF02EF7CE28F90AF47551EB9E3740FDFF60CC1E7F3D07FD040F7976";
+    const string Release="https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.2/";
     public static readonly string[] Files={"三关选关.bat","第二关·革命广场.bat","第三关·万足渡河.bat","驮城母皇·决战演练.bat","安装与游玩说明.txt"};
     static readonly string[] Required={@"winhttp.dll","doorstop_config.ini",@"BepInEx\core\BepInEx.Core.dll",@"BepInEx\core\BepInEx.Unity.IL2CPP.dll",@"dotnet\coreclr.dll",
         @"BepInEx\core\BepInEx.Preloader.Core.dll",@"BepInEx\core\BepInEx.Unity.Common.dll",@"BepInEx\core\Il2CppInterop.Runtime.dll",@"BepInEx\core\0Harmony.dll"};
@@ -137,7 +137,7 @@ public sealed class Installer {
             try{
                 ServicePointManager.SecurityProtocol=SecurityProtocolType.Tls12;
                 var req=(HttpWebRequest)WebRequest.Create(url);
-                req.Timeout=60000;req.ReadWriteTimeout=60000;req.UserAgent="UWD-StoryExpansion-Setup/1.2.1-E";
+                req.Timeout=60000;req.ReadWriteTimeout=60000;req.UserAgent="UWD-StoryExpansion-Setup/1.2.2";
                 using(var response=(HttpWebResponse)req.GetResponse())
                 using(var input=response.GetResponseStream())
                 using(var output=new FileStream(path,FileMode.CreateNew,FileAccess.Write)){
@@ -192,10 +192,10 @@ public sealed class Installer {
             string bundle=P.Combine(source,Plugin);
             if(F.Exists(bundle))F.Copy(bundle,dst);
             else{
-                string zip=Obtain(Mod,ModHash,Release+Mod,"战役扩展 E 版");
+                string zip=Obtain(Mod,ModHash,Release+Mod,"战役扩展 1.2.2 版");
                 using(var z=ZipFile.OpenRead(zip)){
                     var entry=z.GetEntry(PluginPath.Replace('\\','/'));
-                    Check(entry!=null&&entry.Length==20094464,"安装包中缺少正确的 E 版插件。");entry.ExtractToFile(dst);
+                    Check(entry!=null&&entry.Length==20112896,"安装包中缺少正确的 1.2.2 版插件。");entry.ExtractToFile(dst);
                 }
             }
             Check(Same(dst,PluginHash),"战役扩展插件校验失败。请重新解压本安装包，勿使用来历不明的 DLL。");
@@ -313,13 +313,13 @@ internal sealed class SetupWindow:Form{
     }
     public SetupWindow(){
         bool fresh=Installer.Fresh;
-        Text="誓死坚守 · 战役扩展　v1.2.1-E";
+        Text="誓死坚守 · 战役扩展　v1.2.2";
         Font=new Font("Microsoft YaHei UI",10F);AutoScaleMode=AutoScaleMode.Dpi;
         ClientSize=new Size(605,340);StartPosition=FormStartPosition.CenterScreen;
         FormBorderStyle=FormBorderStyle.FixedDialog;MaximizeBox=false;BackColor=Color.FromArgb(245,248,249);
         var title=new Label();title.Font=new Font(Font.FontFamily,16F,FontStyle.Bold);
         Place(this,title,22,18,561,42,fresh?"新玩家安装　/　Windows x64":"老玩家更新　/　Windows x64");
-        Place(this,new Label(),24,68,557,55,fresh?"请先退出游戏。安装程序会核对 E 版插件，按需从官方下载加载器及首次启动依赖。已有 MOD 存档会另行备份。":"请先退出游戏。更新前自动备份旧插件、启动脚本和 MOD 存档。保留现有加载器及其他 MOD。");
+        Place(this,new Label(),24,68,557,55,fresh?"请先退出游戏。安装程序会核对 1.2.2 版插件，按需从官方下载加载器及首次启动依赖。已有 MOD 存档会另行备份。":"请先退出游戏。更新前自动备份旧插件、启动脚本和 MOD 存档。保留现有加载器及其他 MOD。");
         Place(this,new Label(),24,128,560,25,"选择包含 Until We Die.exe 的游戏目录");
         Place(this,folder,24,156,462,30,"");
         Place(this,browse,494,153,87,34,"浏览…");

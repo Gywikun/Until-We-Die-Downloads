@@ -112,7 +112,10 @@ class LauncherTests(unittest.TestCase):
                 if capture.exists() and capture.stat().st_size:
                     break
                 time.sleep(.05)
-            self.assertEqual(capture.read_text(encoding="utf-8-sig"), str(self.root)+"\n"+flag)
+            # CMD can expand an 8.3 TEMP alias before starting the game.
+            directory, argument = capture.read_text(encoding="utf-8-sig").split("\n")
+            self.assertTrue(self.root.samefile(directory), directory)
+            self.assertEqual(argument, flag)
             capture.unlink()
             self.assertEqual(sentinel.read_bytes(), b"sentinel")
         self.assertEqual(set(sentinel.parent.iterdir()), {sentinel})

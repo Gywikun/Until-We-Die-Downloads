@@ -1,12 +1,12 @@
 <div align="center">
   <h1>誓死坚守 · 战役扩展</h1>
   <p><strong>革命广场 · 万足渡河</strong></p>
-  <p><sub>非官方 MOD · v1.2.1-E 狂热者正式版 · Windows x64 · Steam</sub></p>
+  <p><sub>非官方 MOD · v1.2.2 正式版 · Windows x64 · Steam</sub></p>
   <p>
-    <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip"><strong>新玩家安装包</strong></a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip"><strong>老玩家更新包</strong></a> · <a href="https://gywikun.github.io/Until-We-Die-Downloads/"><strong>网页下载站 ↗</strong></a>
+    <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Install-v1.2.2-win-x64-Web.zip"><strong>新玩家安装包</strong></a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Update-v1.2.2-win-x64-Web.zip"><strong>老玩家更新包</strong></a> · <a href="https://github.com/Gywikun/Until-We-Die-Downloads/releases/tag/v1.2.2"><strong>正式发布页 ↗</strong></a>
   </p>
   <p>
-    <sub><a href="#安装与升级">步骤</a> · <a href="#选择关卡">选关</a> · <a href="#实机演示">视频</a> · <a href="INSTALL.md">教程</a> · <a href="CHANGELOG.md">更新</a> · <a href="#玩家反馈">反馈</a></sub>
+    <sub><a href="#安装与升级">步骤</a> · <a href="#training">特训</a> · <a href="#选择关卡">选关</a> · <a href="#实机演示">视频</a> · <a href="INSTALL.md">教程</a> · <a href="CHANGELOG.md">更新</a> · <a href="#玩家反馈">反馈</a></sub>
   </p>
 </div>
 
@@ -14,12 +14,12 @@
 
 ## 安装与升级
 
-**只需下载一个包**（约 20 KB）。需自备 Steam 正版游戏和 Windows x64 系统。
+**只需下载一个包**（约 21 KB）。需自备 Steam 正版游戏和 Windows x64 系统。
 
-- **[新玩家一键安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Install-v1.2.1-E-win-x64-Web.zip)**　首次安装、缺少加载器，或只有 `BepInEx` 文件夹。
-- **[老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/heads/main/packages/v1.2.1-E/UntilWeDie-Update-v1.2.1-E-win-x64-Web.zip)**　旧版 MOD 能运行，或已装好 BepInEx 6 IL2CPP x64。
+- **[新玩家一键安装包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Install-v1.2.2-win-x64-Web.zip)**　首次安装、缺少加载器，或只有 `BepInEx` 文件夹。
+- **[老玩家更新包](https://github.com/Gywikun/Until-We-Die-Downloads/raw/refs/tags/v1.2.2/packages/v1.2.2/UntilWeDie-Update-v1.2.2-win-x64-Web.zip)**　旧版 MOD 能运行，或已装好 BepInEx 6 IL2CPP x64。
 
-E 版运行正常就无需重装；想换用带中文报错提示的启动脚本，可用更新包。
+**从 1.2.1-E 升级**　请重新下载上面的 **老玩家更新包**。旧助手只能安装旧版。退出游戏，备份旧插件、启动脚本和整个 `BepInEx/saves`，再更新。保留旧局请勿点“重新开始”。
 
 <!-- 后续调整首页排版时，请保留此俄文链接和风险提示，始终直接显示。 -->
 
@@ -80,7 +80,7 @@ main 分支 INSTALL.md
 >
 > **备份与冲突**　新装会按需补齐加载器，更新会保留已有加载器。两种助手都会先备份将替换的文件和 `BepInEx\saves` 里的存档。遇到冲突请按提示处理，先不要删除原文件。
 
-**[安装与排错](INSTALL.md)** · [下载失败](INSTALL.md#下载失败怎么办) · [常见报错](INSTALL.md#常见中文提示) · [备份与存档](INSTALL.md#备份与恢复) · [手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.1-E/Winter-Crossing-v1.2.1-E-win-x64-087793C6.zip)（自备加载器） · [源码](installer/)
+**[安装与排错](INSTALL.md)** · [下载失败](INSTALL.md#下载失败怎么办) · [常见报错](INSTALL.md#常见中文提示) · [备份与存档](INSTALL.md#备份与恢复) · [手动安装包](https://github.com/Gywikun/Until-We-Die-Downloads/releases/download/v1.2.2/Winter-Crossing-v1.2.2-win-x64-5639F164.zip)（自备加载器） · [安装助手源码](installer/)
 
 <sub>GitHub 的 Source code 和 Code → Download ZIP 不能用于安装。第三方修改版游戏的安全性和兼容性未经验证。</sub>
 
@@ -99,6 +99,20 @@ main 分支 INSTALL.md
 
 ---
 
+<a name="training"></a>
+
+## 1.2.2 更新了什么
+
+**《革命广场》恢复原版特训。** 选好难度，在安全的白天等约 5 秒，按面板提示用 **Q 或 E** 二选一。面板打开时游戏时钟暂停。伊万和安娜共用首组五张卡，每局随机展示两张，**“战斗训练”并非每局都会出现**。
+
+升级供电机、建主仓库、同时保有四面墙、守过第 5 和第 8 夜，以及在燃料库救出喷火兵，还能获得后续选择。共 **17 张卡，每局最多选 8 次**。[查看全部选项与触发条件](CHANGELOG.md#v122)
+
+**旧档可以补领。** 有敌人或事件尚未结算时先清场、等结算。补领以晨档中能确认的进度为准。特训选择会在**下一次成功的清晨存档**保存。回退请一起还原升级前的插件和存档。
+
+**第二关性能优化。** 减少检查断桥和统计手摇车人员时的重复搜索。伊万爆炸弹、攻速、伤害、敌人数量和画质均未调整。集中死亡或清晨保存时仍可能短暂停顿。
+
+---
+
 ## 实机演示
 
 **革命广场第十夜**，四名狂热者几斧破墙？
@@ -113,7 +127,7 @@ https://github.com/user-attachments/assets/ca8d1f89-a01d-45ca-b42a-e19cddf72510
 - **眩晕**　进场被击晕时不再突然横移。
 - **破墙**　四人收斧、回握的节奏各有不同。
 
-攻击间隔、伤害和存档格式不变。
+以上是 1.2.1-E 的狂热者动作改进，本版继续保留。
 
 ### 从举斧到倒地
 
